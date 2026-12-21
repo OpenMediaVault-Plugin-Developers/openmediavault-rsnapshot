@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-rsnapshot\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 01:26+0000\n"
+"POT-Creation-Date: 2026-12-21 18:57+0000\n"
 "PO-Revision-Date: 2013-12-02 16:36+0000\n"
 "Last-Translator: Giovanni Scafora <scafora.giovanni@gmail.com>, 2026\n"
 "Language-Team: Italian (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-rsnapshot/language/it/)\n"
@@ -20,6 +20,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: it\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+msgid "Command to be run after rsnapshot execution."
+msgstr ""
+
+msgid "Command to be run before rsnapshot execution."
+msgstr ""
 
 msgid "Comment"
 msgstr "Commento"
@@ -32,6 +38,13 @@ msgstr "Job creato."
 
 msgid "Date & Time"
 msgstr "Data e ora"
+
+msgid ""
+"Default rsync long args. All rsync commands have at least these options set."
+" Default is \"--delete --numeric-ids --delete-excluded\". Please check the "
+"<a href=\"http://www.samba.org/ftp/rsync/rsync.html\" "
+"target=\"_blank\">manual page</a> for more details."
+msgstr ""
 
 msgid "Edit"
 msgstr "Modifica"
@@ -58,6 +71,38 @@ msgstr "Se questa opzione è abilitata, rsync non includerà altre partizioni de
 
 msgid "Message"
 msgstr "Messaggio"
+
+msgid ""
+"Number of daily backups to keep. After n backups are created, the first one "
+"will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of hourly backups to keep. After n backups are created, the first one"
+" will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of monthly backups to keep. After n backups are created, the first "
+"one will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of rsync tries. If you experience any network problems or network "
+"card issues that tend to cause ssh to crap-out with \"Corrupted MAC on "
+"input\" errors, for example, set this to a higher value to have the rsync "
+"operation re-tried"
+msgstr ""
+
+msgid ""
+"Number of weekly backups to keep. After n backups are created, the first one"
+" will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of yearly backups to keep. After n backups are created, the first one"
+" will be overwritten."
+msgstr ""
 
 msgid "One filesystem only"
 msgstr "Un solo filesystem"
@@ -97,6 +142,11 @@ msgstr "Esegui"
 
 msgid "Select a group ..."
 msgstr "Seleziona un gruppo..."
+
+msgid ""
+"Show output on error only. If set, no output will be shown on successful "
+"execution.  If no output is generated, no email will be sent if configured."
+msgstr ""
 
 msgid "Source"
 msgstr "Sorgente"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-rsnapshot\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 01:26+0000\n"
+"POT-Creation-Date: 2026-12-21 18:57+0000\n"
 "PO-Revision-Date: 2013-12-02 16:36+0000\n"
 "Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>, 2015-2016,2018,2021\n"
 "Language-Team: Czech (Czech Republic) (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-rsnapshot/language/cs_CZ/)\n"
@@ -18,6 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: cs_CZ\n"
 "Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
+
+msgid "Command to be run after rsnapshot execution."
+msgstr ""
+
+msgid "Command to be run before rsnapshot execution."
+msgstr ""
 
 msgid "Comment"
 msgstr "Komentář"
@@ -29,6 +35,13 @@ msgid "Created job."
 msgstr "Úloha vytvořena."
 
 msgid "Date & Time"
+msgstr ""
+
+msgid ""
+"Default rsync long args. All rsync commands have at least these options set."
+" Default is \"--delete --numeric-ids --delete-excluded\". Please check the "
+"<a href=\"http://www.samba.org/ftp/rsync/rsync.html\" "
+"target=\"_blank\">manual page</a> for more details."
 msgstr ""
 
 msgid "Edit"
@@ -55,6 +68,38 @@ msgid ""
 msgstr "Pokud je toto zapnuto, nástroj rsync se bude držet pouze v rámci daného souborového systému."
 
 msgid "Message"
+msgstr ""
+
+msgid ""
+"Number of daily backups to keep. After n backups are created, the first one "
+"will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of hourly backups to keep. After n backups are created, the first one"
+" will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of monthly backups to keep. After n backups are created, the first "
+"one will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of rsync tries. If you experience any network problems or network "
+"card issues that tend to cause ssh to crap-out with \"Corrupted MAC on "
+"input\" errors, for example, set this to a higher value to have the rsync "
+"operation re-tried"
+msgstr ""
+
+msgid ""
+"Number of weekly backups to keep. After n backups are created, the first one"
+" will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of yearly backups to keep. After n backups are created, the first one"
+" will be overwritten."
 msgstr ""
 
 msgid "One filesystem only"
@@ -95,6 +140,11 @@ msgstr "Spustit"
 
 msgid "Select a group ..."
 msgstr "Vyberte skupinu"
+
+msgid ""
+"Show output on error only. If set, no output will be shown on successful "
+"execution.  If no output is generated, no email will be sent if configured."
+msgstr ""
 
 msgid "Source"
 msgstr "Zdroj"

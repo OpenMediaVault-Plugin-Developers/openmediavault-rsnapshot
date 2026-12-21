@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-rsnapshot\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 01:26+0000\n"
+"POT-Creation-Date: 2026-12-21 18:57+0000\n"
 "PO-Revision-Date: 2013-12-02 16:36+0000\n"
 "Last-Translator: songming <by@songming.me>, 2013-2014,2016,2021-2022\n"
 "Language-Team: Chinese (China) (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-rsnapshot/language/zh_CN/)\n"
@@ -17,6 +17,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Command to be run after rsnapshot execution."
+msgstr ""
+
+msgid "Command to be run before rsnapshot execution."
+msgstr ""
 
 msgid "Comment"
 msgstr "备注"
@@ -29,6 +35,13 @@ msgstr "创建任务。"
 
 msgid "Date & Time"
 msgstr "日期 & 时间"
+
+msgid ""
+"Default rsync long args. All rsync commands have at least these options set."
+" Default is \"--delete --numeric-ids --delete-excluded\". Please check the "
+"<a href=\"http://www.samba.org/ftp/rsync/rsync.html\" "
+"target=\"_blank\">manual page</a> for more details."
+msgstr ""
 
 msgid "Edit"
 msgstr "编辑"
@@ -55,6 +68,38 @@ msgstr "如果启用该参数，rsync 将不会在一个备份点跨越文件系
 
 msgid "Message"
 msgstr "消息"
+
+msgid ""
+"Number of daily backups to keep. After n backups are created, the first one "
+"will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of hourly backups to keep. After n backups are created, the first one"
+" will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of monthly backups to keep. After n backups are created, the first "
+"one will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of rsync tries. If you experience any network problems or network "
+"card issues that tend to cause ssh to crap-out with \"Corrupted MAC on "
+"input\" errors, for example, set this to a higher value to have the rsync "
+"operation re-tried"
+msgstr ""
+
+msgid ""
+"Number of weekly backups to keep. After n backups are created, the first one"
+" will be overwritten."
+msgstr ""
+
+msgid ""
+"Number of yearly backups to keep. After n backups are created, the first one"
+" will be overwritten."
+msgstr ""
 
 msgid "One filesystem only"
 msgstr "仅单文件系统"
@@ -94,6 +139,11 @@ msgstr "运行"
 
 msgid "Select a group ..."
 msgstr "选择一个组 ..."
+
+msgid ""
+"Show output on error only. If set, no output will be shown on successful "
+"execution.  If no output is generated, no email will be sent if configured."
+msgstr ""
 
 msgid "Source"
 msgstr "源"
