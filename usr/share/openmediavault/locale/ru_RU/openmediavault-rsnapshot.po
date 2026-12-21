@@ -28,13 +28,13 @@ msgid "Create"
 msgstr "Создать"
 
 msgid "Created job."
-msgstr "Созданная работа."
+msgstr "Задание создано."
 
 msgid "Date & Time"
 msgstr "Дата и время"
 
 msgid "Edit"
-msgstr "Редактировать"
+msgstr "Изменить"
 
 msgid "Enable"
 msgstr "Включить"
@@ -43,7 +43,7 @@ msgid "Enabled"
 msgstr "Включено"
 
 msgid "Error output only"
-msgstr "Только ошибки отображать"
+msgstr "Только вывод ошибок"
 
 msgid "Execute backup job ..."
 msgstr "Выполнение задания резервного копирования ..."
@@ -54,13 +54,13 @@ msgstr "Группа"
 msgid ""
 "If this is enabled, rsync won't span filesystem partitions within a backup "
 "point."
-msgstr "Если эта опция включена, Rsync не будет охватывать разделы файловой системы в  точке резервной копии."
+msgstr "Если этот параметр включён, rsync не будет пересекать разделы файловых систем внутри точки резервного копирования."
 
 msgid "Message"
 msgstr "Сообщение"
 
 msgid "One filesystem only"
-msgstr "Только одну файловую систему"
+msgstr "Только одна файловая система"
 
 msgid "Post-exec command"
 msgstr "Команда после выполнения"
@@ -69,31 +69,31 @@ msgid "Pre-exec command"
 msgstr "Команда перед выполнением"
 
 msgid "Retain daily"
-msgstr "Сохранение ежедневно"
+msgstr "Хранить по дням"
 
 msgid "Retain hourly"
-msgstr "Сохранение почасовое"
+msgstr "Хранить по часам"
 
 msgid "Retain monthly"
-msgstr "Сохранение ежемесячное"
+msgstr "Хранить по месяцам"
 
 msgid "Retain weekly"
-msgstr "Сохранение еженедельное"
+msgstr "Хранить по неделям"
 
 msgid "Retain yearly"
-msgstr "Сохранять ежегодно"
+msgstr "Хранить по годам"
 
 msgid "Rsnapshot"
 msgstr "Rsnapshot"
 
 msgid "Rsync long arguments"
-msgstr "Rsync длинные аргументы"
+msgstr "Длинные аргументы rsync"
 
 msgid "Rsync tries"
-msgstr "Rsync попытки"
+msgstr "Попытки rsync"
 
 msgid "Run"
-msgstr "Запуск"
+msgstr "Запустить"
 
 msgid "Select a group ..."
 msgstr "Выберите группу ..."
@@ -102,19 +102,19 @@ msgid "Source"
 msgstr "Источник"
 
 msgid "Source folder"
-msgstr "Папка источника"
+msgstr "Исходная папка"
 
 msgid "Target"
 msgstr "Назначение"
 
 msgid "Target folder"
-msgstr "Папка назначения"
+msgstr "Целевая папка"
 
 msgid ""
 "The Folder used as target for backups. Backups will go into a sub-folder "
 "<em>localhost/&lt;label of source filesystem&gt;/&lt;source folder relative "
 "path&gt;</em>"
-msgstr "Папка используется в качестве назначения для резервных копий. Резервные копии будут находиться в подпапке <em>localhost/&lt;label of source filesystem&gt;/&lt;source folder relative path&gt;</em>"
+msgstr "Папка, используемая как целевая для резервных копий. Резервные копии будут находиться в подпапке <em>localhost/&lt;метка исходной файловой системы&gt;/&lt;относительный путь исходной папки&gt;</em>"
 
 msgid "The shared folder to backup."
 msgstr "Общая папка для резервного копирования."
@@ -123,10 +123,10 @@ msgid ""
 "This option specifies the group that the backup directories will belong to. "
 "Note%3A This will only change the group of additionally created dirs. The "
 "backed-up files and directories will mirror the original permissions."
-msgstr "Этот параметр указывает группу, к которой будут принадлежать резервные каталоги. Примечание%3A Это изменит только группу дополнительно созданных каталогов. Резервные файлы и каталоги будут иметь зеркальное отражение исходных разрешений."
+msgstr "Этот параметр указывает группу, к которой будут принадлежать каталоги резервных копий. Примечание%3A это изменит только группу дополнительно созданных каталогов. Резервные копии файлов и каталогов будут повторять исходные права доступа."
 
 msgid "Updated job."
-msgstr "Обновленная работа."
+msgstr "Задание обновлено."
 
 msgid "n/a"
 msgstr "н/д"

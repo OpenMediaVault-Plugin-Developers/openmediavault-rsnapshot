@@ -3,15 +3,16 @@
 # This file is distributed under the same license as the openmediavault-rsnapshot package.
 # 
 # Translators:
-# Karl Jonatan Nyberg, 2021
-# Karl Jonatan Nyberg, 2026
+# Jonatan Nyberg, 2021,2026
+# Jonatan Nyberg, 2021
+# Jonatan Nyberg, 2026
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-rsnapshot\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-31 01:26+0000\n"
 "PO-Revision-Date: 2013-12-02 16:36+0000\n"
-"Last-Translator: Karl Jonatan Nyberg, 2026\n"
+"Last-Translator: Jonatan Nyberg, 2021,2026\n"
 "Language-Team: Swedish (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-rsnapshot/language/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,16 +24,16 @@ msgid "Comment"
 msgstr "Kommentar"
 
 msgid "Create"
-msgstr ""
+msgstr "Skapa"
 
 msgid "Created job."
-msgstr ""
+msgstr "Jobbet har skapats."
 
 msgid "Date & Time"
-msgstr ""
+msgstr "Datum och tid"
 
 msgid "Edit"
-msgstr ""
+msgstr "Redigera"
 
 msgid "Enable"
 msgstr "Aktivera"
@@ -41,10 +42,10 @@ msgid "Enabled"
 msgstr "Aktiverad"
 
 msgid "Error output only"
-msgstr "Endast felutmatning"
+msgstr "Endast felutdata"
 
 msgid "Execute backup job ..."
-msgstr ""
+msgstr "Kör säkerhetskopieringsjobb…"
 
 msgid "Group"
 msgstr "Grupp"
@@ -52,10 +53,10 @@ msgstr "Grupp"
 msgid ""
 "If this is enabled, rsync won't span filesystem partitions within a backup "
 "point."
-msgstr "Om detta är aktiverat spänner rsync inte över filsystemspartitioner inom en säkerhetskopieringspunkt."
+msgstr "När detta är aktiverat går rsync inte över filsystemsgränser inom en säkerhetskopieringspunkt."
 
 msgid "Message"
-msgstr ""
+msgstr "Meddelande"
 
 msgid "One filesystem only"
 msgstr "Endast ett filsystem"
@@ -67,25 +68,25 @@ msgid "Pre-exec command"
 msgstr "Kommando före körning"
 
 msgid "Retain daily"
-msgstr "Behåll dagligen"
+msgstr "Behåll dagliga"
 
 msgid "Retain hourly"
-msgstr "Behåll varje timme"
+msgstr "Behåll timvisa"
 
 msgid "Retain monthly"
-msgstr "Behåll varje månad"
+msgstr "Behåll månatliga"
 
 msgid "Retain weekly"
-msgstr "Behåll varje vecka"
+msgstr "Behåll veckovisa"
 
 msgid "Retain yearly"
-msgstr "Behåll varje år"
+msgstr "Behåll årliga"
 
 msgid "Rsnapshot"
 msgstr "Rsnapshot"
 
 msgid "Rsync long arguments"
-msgstr "Rsync långa argument"
+msgstr "Långa rsync-argument"
 
 msgid "Rsync tries"
 msgstr "Rsync-försök"
@@ -94,7 +95,7 @@ msgid "Run"
 msgstr "Kör"
 
 msgid "Select a group ..."
-msgstr ""
+msgstr "Välj en grupp…"
 
 msgid "Source"
 msgstr "Källa"
@@ -112,19 +113,19 @@ msgid ""
 "The Folder used as target for backups. Backups will go into a sub-folder "
 "<em>localhost/&lt;label of source filesystem&gt;/&lt;source folder relative "
 "path&gt;</em>"
-msgstr "Mappen som används som säkerhetskopia. Säkerhetskopior går till en undermapp <em>localhost/&lt;label för källfilssystem&gt;/&lt;källmapp relativ sökväg&gt;</em>"
+msgstr "Mappen som används som mål för säkerhetskopior. Säkerhetskopiorna placeras i en undermapp med sökvägen <em>localhost/&lt;källfilsystemets etikett&gt;/&lt;källmappens relativa sökväg&gt;</em>."
 
 msgid "The shared folder to backup."
-msgstr ""
+msgstr "Den delade mapp som ska säkerhetskopieras."
 
 msgid ""
 "This option specifies the group that the backup directories will belong to. "
 "Note%3A This will only change the group of additionally created dirs. The "
 "backed-up files and directories will mirror the original permissions."
-msgstr ""
+msgstr "Det här alternativet anger vilken grupp säkerhetskopieringskatalogerna ska tillhöra. Observera%3A Det ändrar endast gruppen för kataloger som skapas. Säkerhetskopierade filer och kataloger behåller de ursprungliga behörigheterna."
 
 msgid "Updated job."
-msgstr ""
+msgstr "Jobbet har uppdaterats."
 
 msgid "n/a"
-msgstr ""
+msgstr "Ej tillgängligt"
