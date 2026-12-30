@@ -3,6 +3,8 @@
 # This file is distributed under the same license as the openmediavault-rsnapshot package.
 # 
 # Translators:
+# d5316b6b4d283a9cbe4ea704ae8abe02_b972f24 <bd82b27c045fcb3aa6bd04640e5224c5_36908>, 2016
+# Damtux, 2013
 # Damtux, 2013
 # Giovanni Scafora <scafora.giovanni@gmail.com>, 2026
 # d5316b6b4d283a9cbe4ea704ae8abe02_b972f24 <bd82b27c045fcb3aa6bd04640e5224c5_36908>, 2016
@@ -13,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 18:57+0000\n"
 "PO-Revision-Date: 2013-12-02 16:36+0000\n"
-"Last-Translator: Giovanni Scafora <scafora.giovanni@gmail.com>, 2026\n"
+"Last-Translator: d5316b6b4d283a9cbe4ea704ae8abe02_b972f24 <bd82b27c045fcb3aa6bd04640e5224c5_36908>, 2016\n"
 "Language-Team: Italian (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-rsnapshot/language/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -22,10 +24,10 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 msgid "Command to be run after rsnapshot execution."
-msgstr ""
+msgstr "Comando da eseguire dopo l'esecuzione di rsnapshot."
 
 msgid "Command to be run before rsnapshot execution."
-msgstr ""
+msgstr "Comando da eseguire prima dell'esecuzione di rsnapshot."
 
 msgid "Comment"
 msgstr "Commento"
@@ -44,7 +46,7 @@ msgid ""
 " Default is \"--delete --numeric-ids --delete-excluded\". Please check the "
 "<a href=\"http://www.samba.org/ftp/rsync/rsync.html\" "
 "target=\"_blank\">manual page</a> for more details."
-msgstr ""
+msgstr "Argomenti lunghi predefiniti di rsync. Tutti i comandi rsync hanno impostate almeno queste opzioni. Il valore predefinito è \"--delete --numeric-ids --delete-excluded\". Consulta la <a href=\"http://www.samba.org/ftp/rsync/rsync.html\" target=\"_blank\">pagina di manuale</a> per maggiori dettagli."
 
 msgid "Edit"
 msgstr "Modifica"
@@ -75,34 +77,34 @@ msgstr "Messaggio"
 msgid ""
 "Number of daily backups to keep. After n backups are created, the first one "
 "will be overwritten."
-msgstr ""
+msgstr "Numero di backup giornalieri da conservare. Dopo aver creato n backup, il primo verrà sovrascritto."
 
 msgid ""
 "Number of hourly backups to keep. After n backups are created, the first one"
 " will be overwritten."
-msgstr ""
+msgstr "Numero di backup orari da conservare. Dopo aver creato n backup, il primo verrà sovrascritto."
 
 msgid ""
 "Number of monthly backups to keep. After n backups are created, the first "
 "one will be overwritten."
-msgstr ""
+msgstr "Numero di backup mensili da conservare. Dopo aver creato n backup, il primo verrà sovrascritto."
 
 msgid ""
 "Number of rsync tries. If you experience any network problems or network "
 "card issues that tend to cause ssh to crap-out with \"Corrupted MAC on "
 "input\" errors, for example, set this to a higher value to have the rsync "
 "operation re-tried"
-msgstr ""
+msgstr "Numero di tentativi di rsync. Se riscontri problemi di rete o della scheda di rete che tendono a far fallire ssh con errori come \"Corrupted MAC on input\", imposta un valore più alto affinché l'operazione rsync venga ritentata."
 
 msgid ""
 "Number of weekly backups to keep. After n backups are created, the first one"
 " will be overwritten."
-msgstr ""
+msgstr "Numero di backup settimanali da conservare. Dopo aver creato n backup, il primo verrà sovrascritto."
 
 msgid ""
 "Number of yearly backups to keep. After n backups are created, the first one"
 " will be overwritten."
-msgstr ""
+msgstr "Numero di backup annuali da conservare. Dopo aver creato n backup, il primo verrà sovrascritto."
 
 msgid "One filesystem only"
 msgstr "Un solo filesystem"
@@ -146,7 +148,7 @@ msgstr "Seleziona un gruppo..."
 msgid ""
 "Show output on error only. If set, no output will be shown on successful "
 "execution.  If no output is generated, no email will be sent if configured."
-msgstr ""
+msgstr "Mostra l'output solo in caso di errore. Se impostato, non verrà mostrato alcun output in caso di esecuzione riuscita. Se non viene generato alcun output, non verrà inviata alcuna e-mail (se configurata)."
 
 msgid "Source"
 msgstr "Sorgente"

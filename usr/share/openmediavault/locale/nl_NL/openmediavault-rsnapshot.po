@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the openmediavault-rsnapshot package.
 # 
 # Translators:
-# Stephan Paternotte <stephan@paternottes.net>, 2025
+# Stephan Paternotte <stephan@paternottes.net>, 2025-2026
 msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-rsnapshot\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 18:57+0000\n"
 "PO-Revision-Date: 2013-12-02 16:36+0000\n"
-"Last-Translator: Stephan Paternotte <stephan@paternottes.net>, 2025\n"
+"Last-Translator: Stephan Paternotte <stephan@paternottes.net>, 2025-2026\n"
 "Language-Team: Dutch (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-rsnapshot/language/nl/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,10 +19,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Command to be run after rsnapshot execution."
-msgstr ""
+msgstr "Opdracht die moet worden uitgevoerd na uitvoering van rsnapshot."
 
 msgid "Command to be run before rsnapshot execution."
-msgstr ""
+msgstr "Opdracht die moet worden uitgevoerd voor uitvoering van rsnapshot."
 
 msgid "Comment"
 msgstr "Commentaar"
@@ -41,7 +41,7 @@ msgid ""
 " Default is \"--delete --numeric-ids --delete-excluded\". Please check the "
 "<a href=\"http://www.samba.org/ftp/rsync/rsync.html\" "
 "target=\"_blank\">manual page</a> for more details."
-msgstr ""
+msgstr "Standaard rsync lange argumenten. Bij alle rsync-opdrachten worden ten minste deze opties ingesteld. Standaard is \"-delete --numeric-ids --delete-excluded\". Zie de <a href=\"http://www.samba.org/ftp/rsync/rsync.html\" target=\"_blank\">handleiding</a> voor meer details."
 
 msgid "Edit"
 msgstr "Bewerken"
@@ -72,34 +72,34 @@ msgstr "Bericht"
 msgid ""
 "Number of daily backups to keep. After n backups are created, the first one "
 "will be overwritten."
-msgstr ""
+msgstr "Aantal dagelijkse back-ups om te bewaren. Nadat n back-ups zijn gemaakt, wordt de eerste overschreven."
 
 msgid ""
 "Number of hourly backups to keep. After n backups are created, the first one"
 " will be overwritten."
-msgstr ""
+msgstr "Aantal uurlijkse back-ups om te bewaren. Nadat n back-ups zijn gemaakt, wordt de eerste overschreven."
 
 msgid ""
 "Number of monthly backups to keep. After n backups are created, the first "
 "one will be overwritten."
-msgstr ""
+msgstr "Aantal maandelijkse back-ups om te bewaren. Nadat n back-ups zijn gemaakt, wordt de eerste overschreven."
 
 msgid ""
 "Number of rsync tries. If you experience any network problems or network "
 "card issues that tend to cause ssh to crap-out with \"Corrupted MAC on "
 "input\" errors, for example, set this to a higher value to have the rsync "
 "operation re-tried"
-msgstr ""
+msgstr "Aantal rsync-pogingen. Als u problemen met het netwerk of de netwerkkaart ondervindt die ertoe leiden dat ssh wordt uitgeschakeld met \"Corrupted MAC on input\"-fouten, stelt u dit bijv. in op een hogere waarde om de rsync-bewerking opnieuw te laten proberen"
 
 msgid ""
 "Number of weekly backups to keep. After n backups are created, the first one"
 " will be overwritten."
-msgstr ""
+msgstr "Aantal wekelijkse back-ups om te bewaren. Nadat n back-ups zijn gemaakt, wordt de eerste overschreven."
 
 msgid ""
 "Number of yearly backups to keep. After n backups are created, the first one"
 " will be overwritten."
-msgstr ""
+msgstr "Aantal jaarlijkse back-ups om bij te houden. Nadat n back-ups zijn gemaakt, wordt de eerste overschreven."
 
 msgid "One filesystem only"
 msgstr "Slechts één bestandssysteem"
@@ -143,7 +143,7 @@ msgstr "Selecteer een groep…"
 msgid ""
 "Show output on error only. If set, no output will be shown on successful "
 "execution.  If no output is generated, no email will be sent if configured."
-msgstr ""
+msgstr "Uitvoer alleen weergeven bij fouten. Indien ingesteld, wordt er geen uitvoer getoond bij succesvolle uitvoering. Als er geen uitvoer wordt gegenereerd, wordt er geen e-mail verzonden indien geconfigureerd."
 
 msgid "Source"
 msgstr "Bron"
