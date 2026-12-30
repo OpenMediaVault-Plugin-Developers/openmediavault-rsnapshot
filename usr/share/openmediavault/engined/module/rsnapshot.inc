@@ -41,12 +41,13 @@ class OMVModuleRSnapshot extends \OMV\Engine\Module\ServiceAbstract
     {
         $uuid = $object['uuid'];
         $db = \OMV\Config\Database::getInstance();
-        $objects = $db->get('conf.service.rsnapshot');
+        $objects = $db->get('conf.service.rsnapshot.job');
         foreach ($objects as $objectk => $objectv) {
             $src = $objectv->get('src.sharedfolderref');
             $dest = $objectv->get('dest.sharedfolderref');
             if ($src == $uuid || $dest == $uuid) {
                 $this->setDirty();
+                break;
             }
         }
     }
