@@ -1,3 +1,10 @@
+openmediavault-rsnapshot (8.1.2) stable; urgency=low
+
+  * Fix manual execution if OMV_RSNAPSHOT_CRONSCRIPT is not set
+  * Fix check for running jobs
+
+ -- OpenMediaVault Plugin Developers <plugins@omv-extras.org>  Wed, 30 Dec 2026 20:56:07 +0000
+
 openmediavault-rsnapshot (8.1.1) stable; urgency=low
 
   * Fix snapshot_root for some cases
