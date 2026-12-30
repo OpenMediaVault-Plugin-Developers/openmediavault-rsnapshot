@@ -55,7 +55,7 @@ class OMVRpcServiceRsnapshot extends \OMV\Rpc\ServiceAbstract {
             $objectv->set('sourcefoldername', $sfObject->get('name'));
             $sfObject = $db->get('conf.system.sharedfolder', $objectv->get('dest.sharedfolderref'));
             $objectv->set('targetfoldername', $sfObject->get('name'));
-            $objectv->add('running', file_exists(sprintf('/var/run/rsnapshot-%s', $objectv->get('uuid'))));
+            $objectv->add('running', file_exists(sprintf('/var/run/rsnapshot-%s.pid', $objectv->get('uuid'))));
             $objectsAssoc[] = $objectv->getAssoc();
         }
         // Filter the result.
@@ -141,7 +141,8 @@ class OMVRpcServiceRsnapshot extends \OMV\Rpc\ServiceAbstract {
         return $this->execBgProc(function($bgStatusFilename, $bgOutputFilename)
             use ($params, $level) {
                 $cmdArgs = [];
-                $cmdArgs[] = $GLOBALS['OMV_RSNAPSHOT_CRONSCRIPT'];
+                $cmdArgs[] = \OMV\Environment::get('OMV_RSNAPSHOT_CRONSCRIPT',
+                    '/var/lib/openmediavault/cron.d/rsnapshot');
                 $cmdArgs[] = $level;
                 $cmdArgs[] = $params['uuid'];
                 $cmd = new \OMV\System\Process('/bin/sh', $cmdArgs);
