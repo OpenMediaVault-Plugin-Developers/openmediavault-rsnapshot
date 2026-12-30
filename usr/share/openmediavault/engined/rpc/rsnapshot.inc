@@ -55,7 +55,7 @@ class OMVRpcServiceRsnapshot extends \OMV\Rpc\ServiceAbstract {
             $objectv->set('sourcefoldername', $sfObject->get('name'));
             $sfObject = $db->get('conf.system.sharedfolder', $objectv->get('dest.sharedfolderref'));
             $objectv->set('targetfoldername', $sfObject->get('name'));
-            $objectv->add('running', file_exists(sprintf('/var/run/rsnapshot-%s.pid', $objectv->get('uuid'))));
+            $objectv->add('running', 'boolean', file_exists(sprintf('/var/run/rsnapshot-%s.pid', $objectv->get('uuid'))));
             $objectsAssoc[] = $objectv->getAssoc();
         }
         // Filter the result.
