@@ -6,6 +6,7 @@ if [ -z "$1" ]; then
 fi
 
 mail=false
+rc=0
 {%- set rsnapshot = '/usr/bin/rsnapshot' %}
 {%- for job in config.jobs.job %}
 {%- set uuid = job.uuid %}
@@ -87,9 +88,13 @@ if [ "$2" = "{{ uuid }}" ] || ([ -z "$2" ] && [ "$skip" = false ]); then
     echo "starting $1 backup for {{ uuid }}"
 {%- endif %}
     {{ rsnapshot }} -c "{{ confs_dir }}/rsnapshot-{{ uuid }}.conf" "$1"
+    # exit code 2 means the backup finished with warnings
+    ret=$?
+    if [ ${ret} -ne 0 ] && [ ${ret} -ne 2 ]; then rc=1; fi
 fi
 {%- endif %}
 {%- endfor %}
 if [ "$mail" = true ]; then
     echo "Backups finished."
 fi
+exit ${rc}
